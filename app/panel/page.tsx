@@ -1,0 +1,1 @@
+import type { Metadata } from "next"; import { Panel } from "@/components/Panel"; export const metadata: Metadata = { title: "Tus cartas", robots: { index: false } }; export default function P() { return <Panel />; }

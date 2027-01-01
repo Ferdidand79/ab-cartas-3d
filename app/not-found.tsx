@@ -1,0 +1,1 @@
+export default function No() { return <main className="simple"><div className="simple-fondo" /><section className="caja"><h1>Este espacio no existe</h1><p>Revisa el enlace que te compartieron o deja una carta para Abel.</p><a className="boton" href="/">Ir a las cartas de Abel</a></section></main>; }

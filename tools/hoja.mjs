@@ -1,0 +1,2 @@
+import sharp from "sharp"; const [, , S, out, w, c, ...n] = process.argv; const b = []; let h = 0; for (const [i, x] of n.entries()) { const k = await sharp(`${S}/${x}.jpg`).resize({ width: +w }).toBuffer({ resolveWithObject: true }); h = Math.max(h, k.info.height); b.push({ input: k.data, left: (i % c) * (+w + 6), top: Math.floor(i / c) * (h + 6) }); }
+await sharp({ create: { width: c * (+w + 6), height: Math.ceil(n.length / c) * (h + 6), channels: 3, background: "#fff" } }).composite(b).jpeg({ quality: 84 }).toFile(`${S}/${out}.jpg`);

@@ -1,0 +1,14 @@
+node_modules
+.next
+.env*
+.git
+.vercel
+.claude
+data-local
+docs
+wiki
+tools
+tests
+.acceso-panel.txt
+respaldos
+video

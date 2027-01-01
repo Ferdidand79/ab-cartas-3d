@@ -1,0 +1,1 @@
+import type { Metadata } from "next"; import { Crear } from "@/components/Crear"; export const metadata: Metadata = { title: "Crea tu espacio de cartas para el 2027" }; export default function P() { return <Crear />; }
