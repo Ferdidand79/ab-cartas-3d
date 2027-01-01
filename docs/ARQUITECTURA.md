@@ -3,16 +3,14 @@
 Una sola aplicación Next.js sirve las páginas, la API y el mundo 3D. La base es Postgres: Neon en producción y PGlite (Postgres dentro de Node) en desarrollo.
 
 ```mermaid
-flowchart LR
-  V[Visitante] --> P[Páginas Next.js]
-  D[Dueño] --> P
-  P --> R[Componentes React]
-  R --> M[Motor 3D<br/>lib/estacion]
-  R --> A[Rutas /api]
-  A --> L[lib/api.ts]
-  L --> S[Origen, sesión y topes]
-  L --> F[Filtro de tono]
-  L --> B[(Postgres)]
+flowchart TD
+  V["Visitante"] --> P["Páginas de Next.js"]
+  D["Dueño"] --> P
+  P --> M["Mundo 3D"]
+  P --> A["Rutas de la API"]
+  A --> S["Origen, sesión y topes"]
+  S --> F["Filtro de tono"]
+  F --> B["Base Postgres"]
 ```
 
 ## El camino de una carta
